@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1 id="titulo">Titulo original</h1>
+  <button onclick="alterar()">Alterar</button>
+
+  <p id="p1">Item 1</p>
+  <p id="p2">Item 2</p>
+  <p id="p3">Item 3</p>
+
+  <script>
+    function alterar() {
+      // Manipulação manual e repetitiva do DOM
+      document.getElementById("titulo").innerText = "Novo titulo";
+      document.getElementById("p1").innerText = "Alterado";
+      document.getElementById("p2").innerText = "Alterado";
+      document.getElementById("p3").innerText = "Alterado";
+    }
+  </script>
+</body>
+</html>
